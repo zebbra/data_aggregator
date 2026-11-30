@@ -1,8 +1,8 @@
 # Builder images: https://hub.docker.com/r/hexpm/elixir/tags?name=alpine
 # Runner images: https://hub.docker.com/_/alpine?tab=tags
 ARG ELIXIR_VERSION=1.20.5
-ARG OTP_VERSION=29.1.2
-ARG ALPINE_VERSION=3.22.8
+ARG OTP_VERSION=29.1.3
+ARG ALPINE_VERSION=3.24.4
 
 ARG BUILDER_IMAGE="hexpm/elixir:${ELIXIR_VERSION}-erlang-${OTP_VERSION}-alpine-${ALPINE_VERSION}"
 ARG RUNNER_IMAGE="alpine:${ALPINE_VERSION}"

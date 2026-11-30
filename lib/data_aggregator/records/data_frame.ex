@@ -188,6 +188,9 @@ defmodule DataAggregator.Records.DataFrame do
   column and computes it. Polars compiles this to a streaming scan that
   reports total row count (including nil rows) without holding rows in
   memory.
+
+  `Series.count/1` is aggregated alongside so that Polars parses the column
+  values and fails on malformed rows instead of only counting lines
   """
   def row_count(file) when is_binary(file) do
     with {:ok, ldf} <- from_file(file, lazy: true) do
@@ -196,7 +199,7 @@ defmodule DataAggregator.Records.DataFrame do
       rows =
         ldf
         |> Explorer.DataFrame.summarise_with(fn lf ->
-          [n: Explorer.Series.size(lf[first_col])]
+          [n: Explorer.Series.size(lf[first_col]), parsed: Explorer.Series.count(lf[first_col])]
         end)
         |> Explorer.DataFrame.collect()
         |> Explorer.DataFrame.pull("n")

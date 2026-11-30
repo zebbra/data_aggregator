@@ -215,8 +215,7 @@ defmodule DataAggregatorWeb.CollectionLive.ImageUpload.Index do
                 class="progress progress-primary w-56"
                 value={@selected_image_upload.mapping_progress * 100}
                 max="100"
-              >
-              </progress>
+              ></progress>
               {format_percent(@selected_image_upload.mapping_progress)}
             </:item>
             <:item title={~t"Mapped"m}>
