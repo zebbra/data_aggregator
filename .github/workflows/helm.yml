@@ -8,7 +8,7 @@ on:
 jobs:
   publish:
     name: Publish Helm chart
-    runs-on: hetzner
+    runs-on: ovh
 
     steps:
       - name: Checkout code
@@ -34,7 +34,7 @@ jobs:
           helm push "$CHART_FILE" oci://quay.io/zebbra/charts
 
   dispatch:
-    runs-on: hetzner
+    runs-on: ovh
     permissions:
       contents: write
 

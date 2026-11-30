@@ -32,7 +32,7 @@ jobs:
 
   test:
     name: Run tests
-    runs-on: hetzner
+    runs-on: ovh
 
     env:
       OPEN_CAGE_DATA_API_KEY: ${{ secrets.OPEN_CAGE_DATA_API_KEY }}
@@ -154,7 +154,7 @@ jobs:
 
   build:
     name: Build Docker image
-    runs-on: hetzner
+    runs-on: ovh
     if: github.repository == 'zebbra/data_aggregator'
     steps:
       - uses: actions/checkout@v7
@@ -190,7 +190,7 @@ jobs:
   push:
     name: Push Docker image
     needs: [test, build]
-    runs-on: hetzner
+    runs-on: ovh
     if: github.repository == 'zebbra/data_aggregator' && (github.ref == 'refs/heads/develop' || github.ref_type == 'tag')
     steps:
       - uses: actions/checkout@v7
@@ -251,7 +251,7 @@ jobs:
       pull-requests: write
     needs: push
     if: github.repository == 'zebbra/data_aggregator' && github.ref_type == 'tag'
-    runs-on: hetzner
+    runs-on: ovh
     environment: zebbra
     steps:
       - name: Get token for gh app Token

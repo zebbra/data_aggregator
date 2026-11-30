@@ -5,7 +5,7 @@ on:
 
 jobs:
   validate-semver-order:
-    runs-on: ubuntu-latest
+    runs-on: ovh
     steps:
       - uses: actions/checkout@v7
         with:
