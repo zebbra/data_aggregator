@@ -72,8 +72,7 @@ defmodule DataAggregatorWeb.Components.Flash do
             @kind == :error && "progress-error"
           ]}
           value="1"
-        >
-        </progress>
+        ></progress>
         <.icon :if={@kind == :info} name="hero-information-circle-mini" class="size-6" />
         <.icon :if={@kind == :error} name="hero-exclamation-circle-mini" class="size-6" />
 

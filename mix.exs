@@ -242,7 +242,7 @@ defmodule DataAggregator.MixProject do
       {:phoenix_ecto, "~> 4.6"},
       {:phoenix_html, "~> 4.3"},
       {:phoenix_live_reload, "~> 1.6", only: :dev},
-      {:phoenix_live_view, "~> 1.1.14"},
+      {:phoenix_live_view, "~> 1.2"},
       {:phoenix_storybook, "~> 1.3"},
       {:tidewave, "~> 0.4", only: [:dev]},
       {:live_debugger, "~> 1.0", only: [:dev]},
@@ -273,7 +273,7 @@ defmodule DataAggregator.MixProject do
       {:mix_audit, "~> 2.0", only: [:dev, :test], runtime: false},
       {:mix_test_watch, "~> 1.0", only: [:dev, :test], runtime: false},
       {:assertions, "~> 0.19", only: :test},
-      {:git_ops, "~> 2.10.0", only: [:dev]},
+      {:git_ops, "~> 2.12.4", only: [:dev]},
       {:ex_check, "~> 0.16", only: [:dev, :test], runtime: false},
       {:sobelow, "~> 0.14", only: [:dev, :test], runtime: false},
       {:doctor, "~> 0.23", only: [:dev, :test], runtime: false},
@@ -296,13 +296,13 @@ defmodule DataAggregator.MixProject do
        override: true},
 
       # Internationalization and Localization
-      {:gettext, "~> 0.26"},
+      {:gettext, "~> 1.0"},
       {:ex_cldr, "~> 2.37"},
       {:ex_cldr_dates_times, "~> 2.20"},
       {:ex_cldr_numbers, "~> 2.31"},
       {:ex_cldr_units, "~> 3.16"},
       {:ex_cldr_plugs, "~> 1.3"},
-      {:timex, "~> 3.0"},
+      {:timex, "~> 4.0"},
 
       # HTTP and API Utilities
       {:hackney, "~> 4.7"},
@@ -317,7 +317,7 @@ defmodule DataAggregator.MixProject do
       {:castore, "~> 1.0"},
 
       # Data Processing and Parsing
-      {:explorer, "~> 0.12.0"},
+      {:explorer, "~> 0.13.0"},
       {:csv, "~> 3.2"},
       {:waffle, "~> 2.0"},
       {:ex_aws, "~> 2.7"},
@@ -330,14 +330,14 @@ defmodule DataAggregator.MixProject do
       {:oban_live_dashboard, "~> 0.2.0"},
 
       # Monitoring and Tracing
-      {:phoenix_live_dashboard, "~> 0.8.4"},
-      {:sentry, "~> 13.5"},
+      {:phoenix_live_dashboard, "~> 0.9.1"},
+      {:sentry, "~> 14.1"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 1.0"},
       {:recon, "~> 2.5", only: :dev},
 
       # Clustering
-      {:dns_cluster, "~> 0.2.0"},
+      {:dns_cluster, "~> 0.3.1"},
 
       # Utilities and Helpers
       {:envy, "~> 1.1.1"},
