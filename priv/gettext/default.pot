@@ -1197,8 +1197,6 @@ msgid "Images available"
 msgstr ""
 
 #: lib/data_aggregator_web/live/collection_live/record/filter_component.ex:6
-#: lib/data_aggregator_web/live/collection_live/record/filter_component.ex:6
-#: lib/data_aggregator_web/live/collection_live/record/filter_component.ex:6
 #, elixir-autogen, elixir-format
 msgid "Please review the form and try again"
 msgstr ""
@@ -1782,7 +1780,6 @@ msgctxt "DataAggregatorWeb.Components.FieldGroup"
 msgid "No entries found"
 msgstr ""
 
-#: lib/data_aggregator_web/components/layouts/shared/appbar.html.heex:30
 #: lib/data_aggregator_web/components/layouts/shared/appbar.html.heex:30
 #, elixir-autogen, elixir-format
 msgid "Sign out"
@@ -2795,18 +2792,15 @@ msgid "The mapping identifier links image filenames to records by matching the p
 msgstr ""
 
 #: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:71
-#: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:71
 #, elixir-autogen, elixir-format
 msgid "Administration"
 msgstr ""
 
 #: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:92
-#: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:92
 #, elixir-autogen, elixir-format
 msgid "Guide"
 msgstr ""
 
-#: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:112
 #: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:112
 #, elixir-autogen, elixir-format
 msgid "Tutorials"
@@ -2975,7 +2969,6 @@ msgstr ""
 msgid "An import for this dataset is already in process"
 msgstr ""
 
-#: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:48
 #: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:48
 #, elixir-autogen, elixir-format
 msgid "Datasets"
@@ -3303,7 +3296,6 @@ msgctxt "DataAggregatorWeb.CollectionLive.Record.ValidationModal"
 msgid "Validate"
 msgstr ""
 
-#: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:132
 #: lib/data_aggregator_web/components/layouts/shared/main_navigation.html.heex:132
 #, elixir-autogen, elixir-format
 msgid "Terms&Conditions"
